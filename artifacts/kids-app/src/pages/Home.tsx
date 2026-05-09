@@ -58,11 +58,9 @@ export default function Home() {
         </motion.div>
         
         <h1 className="text-5xl md:text-7xl font-black text-foreground tracking-tight drop-shadow-sm">
-          Welcome to
-          <br />
-          <span className="text-primary inline-block transform hover:scale-110 transition-transform cursor-default">Kids</span>{" "}
-          <span className="text-secondary inline-block transform hover:scale-110 transition-transform cursor-default">Learning</span>{" "}
-          <span className="text-accent inline-block transform hover:scale-110 transition-transform cursor-default">World</span>
+          <span className="text-primary inline-block transform hover:scale-110 transition-transform cursor-default">Learn</span>{" "}
+          <span className="text-secondary inline-block transform hover:scale-110 transition-transform cursor-default">with</span>{" "}
+          <span className="text-accent inline-block transform hover:scale-110 transition-transform cursor-default">Fun!</span>
         </h1>
         <p className="mt-6 text-xl md:text-2xl text-muted-foreground font-bold">
           Where would you like to go today?
