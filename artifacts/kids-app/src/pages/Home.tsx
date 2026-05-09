@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { motion } from "framer-motion";
-import { BookOpen, PenTool, Palette, UploadCloud, Sparkles } from "lucide-react";
+import { BookOpen, PenTool, Palette, FolderOpen, Sparkles } from "lucide-react";
 
 export default function Home() {
   const cards = [
@@ -35,13 +35,13 @@ export default function Home() {
       delay: 0.3
     },
     {
-      id: "upload",
-      title: "My Stuff",
-      description: "Add new books!",
-      icon: UploadCloud,
-      color: "bg-orange-400",
-      shadow: "shadow-orange-300",
-      path: "/upload",
+      id: "projects",
+      title: "My Projects",
+      description: "View & edit your books!",
+      icon: FolderOpen,
+      color: "bg-violet-500",
+      shadow: "shadow-violet-300",
+      path: "/projects",
       delay: 0.4
     }
   ];

@@ -7,7 +7,7 @@ import Home from "@/pages/Home";
 import Storybook from "@/pages/Storybook";
 import Workbook from "@/pages/Workbook";
 import Paint from "@/pages/Paint";
-import Upload from "@/pages/Upload";
+import Projects from "@/pages/Projects";
 import NotFound from "@/pages/not-found";
 import { AnimatePresence, motion } from "framer-motion";
 
@@ -15,7 +15,7 @@ const queryClient = new QueryClient();
 
 function Router() {
   const [location] = useLocation();
-  
+
   return (
     <div className="pb-24 min-h-[100dvh] flex flex-col relative overflow-x-hidden">
       <AnimatePresence mode="wait">
@@ -32,7 +32,7 @@ function Router() {
             <Route path="/storybook" component={Storybook} />
             <Route path="/workbook" component={Workbook} />
             <Route path="/paint" component={Paint} />
-            <Route path="/upload" component={Upload} />
+            <Route path="/projects" component={Projects} />
             <Route component={NotFound} />
           </Switch>
         </motion.div>
